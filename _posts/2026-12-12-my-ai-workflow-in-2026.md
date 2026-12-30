@@ -1,4 +1,9 @@
-# My AI Workflow in 2026
+---
+title: My AI Workflow in 2026
+date: 2026-12-12
+layout: post
+excerpt: The principles, tools, and techniques behind my AI workflow.
+---
 
 As we finish out 2026, I wanted to write down my current AI workflow for Software Engineering projects.  It’s not unique or surprising, but I think it will be fun to look back in 6-12 months and see how much has changed.  I evolved my workflow significantly and frequently throughout the year so this will be a snapshot of where things are at the end of the year.
 
